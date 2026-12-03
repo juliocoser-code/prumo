@@ -1,0 +1,14 @@
+[Unit]
+Description=Prumo - conector do WhatsApp
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/home/ubuntu/prumo/conector-whatsapp
+ExecStart=/usr/bin/node conector.mjs
+Restart=always
+RestartSec=10
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target

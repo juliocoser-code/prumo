@@ -1,0 +1,4 @@
+.env
+sessao/
+fila.json
+node_modules/
